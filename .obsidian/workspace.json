@@ -22,6 +22,26 @@
             }
           }
         ]
+      },
+      {
+        "id": "01263aeff7142c9c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1e9abcdaf7aea04f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "_posts/2026-12-14-travel-log-sinai.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "2026-12-14-travel-log-sinai"
+            }
+          }
+        ]
       }
     ],
     "direction": "vertical"
@@ -189,11 +209,13 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "ece8f91d3febebcd",
+  "active": "1e9abcdaf7aea04f",
   "lastOpenFiles": [
+    "_posts/2026-27-11-karhutla-sebagai-efek-dari-keretakan-metabolis.md",
+    "_posts/2026-12-14-travel-log-sinai.md",
+    "_posts/2026-12-10-hubungan-posisi-kelas-dengan-kesadaran-kelas.md",
     "assets/img/posts/6a8fc296e7cad 1.jpg",
     "_posts/2023-04-19-hikmah-puasa-kita-di-tengah-kemubaziran-neoliberalisme.md",
-    "_posts/2026-27-11-karhutla-sebagai-efek-dari-keretakan-metabolis.md",
     "_site/assets/img/posts/2026-09-20-5.md",
     "assets/img/posts/6a8fc296e7cad.jpg",
     "Artikel.base",
@@ -226,7 +248,6 @@
     "_posts/2026-09-30-krisis-kebudayaan-adukan-semen.md",
     "_posts/2026-09-30-hubungan-musykil-antara-mutsaqqaf-dan-kekuasaan.md",
     "_posts/2026-11-09-momen-yang-tepat-untuk-pensiun-sebagai-layouter.md",
-    "_posts/2026-08-02-catatan-pembahasan-metode-dasar-4.md",
     "template"
   ]
 }
