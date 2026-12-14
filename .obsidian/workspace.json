@@ -33,12 +33,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_posts/2026-12-14-travel-log-sinai.md",
+                "file": "_posts/2026-12-10-hubungan-posisi-kelas-dengan-kesadaran-kelas.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "2026-12-14-travel-log-sinai"
+              "title": "2026-12-10-hubungan-posisi-kelas-dengan-kesadaran-kelas"
             }
           }
         ]
@@ -103,7 +103,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "cc3b6424d85c0542",

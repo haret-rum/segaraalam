@@ -11,7 +11,7 @@ tags:
   - kapitalisme
   - pekerja
 image:
-  path: /assets/images/posts/2026-12-10-hubungan-posisi-kelas-dengan-kesadaran-kelas-1796900311458.png
+  path: /assets/img/posts/2026-12-10-hubungan-posisi-kelas-dengan-kesadaran-kelas-1796900311458.png
   alt: ""
 ---
 
