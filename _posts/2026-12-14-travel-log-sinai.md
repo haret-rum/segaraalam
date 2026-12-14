@@ -1,8 +1,5 @@
 ---
 categories: Catatan
-image:
-  path: ""
-  alt: ""
 math: true
 mermaid: true
 toc:
