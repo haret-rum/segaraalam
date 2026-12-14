@@ -1,0 +1,130 @@
+
+{% assign gallery_id = include.id | default: "gallery" %}
+
+<div class="photo-carousel" id="{{ gallery_id }}">
+  <div class="photo-carousel-track">
+    {% for photo in include.images %}
+    <figure class="photo-carousel-slide">
+      <img
+        src="{{ photo.src | relative_url }}"
+        alt="{{ photo.alt | escape }}"
+        loading="lazy"
+      >
+      {% if photo.caption %}
+      <figcaption>{{ photo.caption }}</figcaption>
+      {% endif %}
+    </figure>
+    {% endfor %}
+  </div>
+
+  <button class="photo-carousel-btn prev"
+          type="button"
+          aria-label="Foto sebelumnya">
+    &#10094;
+  </button>
+
+  <button class="photo-carousel-btn next"
+          type="button"
+          aria-label="Foto berikutnya">
+    &#10095;
+  </button>
+</div>
+
+<style>
+.photo-carousel {
+  position: relative;
+  margin: 1.5rem 0;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.photo-carousel-track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.photo-carousel-track::-webkit-scrollbar {
+  display: none;
+}
+
+.photo-carousel-slide {
+  flex: 0 0 100%;
+  min-width: 0;
+  margin: 0;
+  scroll-snap-align: center;
+  text-align: center;
+}
+
+.photo-carousel-slide img {
+  display: block;
+  width: 100%;
+  max-height: 65vh;
+  object-fit: contain;
+  margin: auto;
+  background: var(--card-bg);
+}
+
+.photo-carousel-slide figcaption {
+  padding: 0.6rem;
+  font-size: 0.85rem;
+  color: var(--text-muted-color);
+}
+
+.photo-carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 0;
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  cursor: pointer;
+  background: rgba(0,0,0,.55);
+  color: white;
+  font-size: 18px;
+}
+
+.photo-carousel-btn.prev { left: 10px; }
+.photo-carousel-btn.next { right: 10px; }
+
+.photo-carousel-btn:hover {
+  background: rgba(0,0,0,.8);
+}
+
+@media (max-width: 576px) {
+  .photo-carousel-btn {
+    width: 32px;
+    height: 32px;
+  }
+}
+</style>
+
+<script>
+(() => {
+  document.querySelectorAll('.photo-carousel:not([data-ready])')
+    .forEach(carousel => {
+      carousel.dataset.ready = 'true';
+
+      const track = carousel.querySelector('.photo-carousel-track');
+      const prev = carousel.querySelector('.prev');
+      const next = carousel.querySelector('.next');
+
+      prev.addEventListener('click', () => {
+        track.scrollBy({
+          left: -track.clientWidth,
+          behavior: 'smooth'
+        });
+      });
+
+      next.addEventListener('click', () => {
+        track.scrollBy({
+          left: track.clientWidth,
+          behavior: 'smooth'
+        });
+      });
+    });
+})();
+</script>

@@ -11,6 +11,61 @@ tags:
   - sinai
 date: 2026-12-14
 author:
+gallery_1:
+  - src: /assets/img/gallery/benteng-salahuddin.jpeg
+    alt: Benteng Salahuddin
+  - src: /assets/img/gallery/teluk-fjord.jpeg
+    alt: Teluk Fjord
+
+gallery_2:
+  - src: /assets/img/gallery/Nuweiba-1.jpeg
+    alt: Nuweiba 1
+  - src: /assets/img/gallery/Nuweiba-2.jpg
+    alt: Nuweiba 2
+  - src: /assets/img/gallery/Nuweiba-3.jpg
+    alt: Nuweiba 3
+  - src: /assets/img/gallery/Nuweiba-4.jpg
+    alt: Nuweiba 4
+  - src: /assets/img/gallery/Nuweiba-5.jpeg
+    alt: Nuweiba 5
+
+gallery_3:
+  - src: /assets/img/gallery/sinai-0.jpg
+    alt: Sinai 0
+  - src: /assets/img/gallery/sinai-1.jpg
+    alt: Sinai 1
+  - src: /assets/img/gallery/sinai-2.JPG
+    alt: Sinai 2
+  - src: /assets/img/gallery/sinai-3.jpeg
+    alt: Sinai 3
+  - src: /assets/img/gallery/sinai-4.jpeg
+    alt: Sinai 4
+  - src: /assets/img/gallery/sinai-5.jpeg
+    alt: Sinai 5
+  - src: /assets/img/gallery/sinai-6.jpeg
+    alt: Sinai 6
+  - src: /assets/img/gallery/sinai-7.jpeg
+    alt: Sinai 7
+  - src: /assets/img/gallery/sinai-8.jpeg
+    alt: Sinai 8
+  - src: /assets/img/gallery/sinai-9.jpeg
+    alt: Sinai 9
+  - src: /assets/img/gallery/sinai-10.jpeg
+    alt: Sinai 10
+  - src: /assets/img/gallery/sinai-11.jpeg
+    alt: Sinai 11
+  - src: /assets/img/gallery/sinai-12.jpeg
+    alt: Sinai 12
+  - src: /assets/img/gallery/sinai-13.jpeg
+    alt: Sinai 13
+  - src: /assets/img/gallery/sinai-14.jpeg
+    alt: Sinai 14
+  - src: /assets/img/gallery/sinai-15.jpg
+    alt: Sinai 15
+  - src: /assets/img/gallery/sinai-16.jpg
+    alt: Sinai 16
+  - src: /assets/img/gallery/sinai-17.jpg
+    alt: Sinai 17
 ---
 
 <div style="position:relative;width:820px;max-width:100%;height:560px;"><iframe width="820" height="560" src="https://maps.google.com/maps?q=29.9860758%2C+31.3086115&t=&z=13&ie=UTF8&iwloc=&output=embed" style="border:0;width:100%;height:100%;display:block;background:#fff;position:relative;z-index:2;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><span style="position:absolute;bottom:4px;left:8px;z-index:1;max-width:90%;overflow:hidden;white-space:nowrap;font-size:12px;line-height:1.2;color:#666;"><a href="https://www.time-date.net">time and date</a> - <a href="https://www.embedgooglemaps.xyz">adding google map to website</a></span></div>
@@ -50,6 +105,8 @@ Kami berfoto di seberang benteng itu. Dengan matahari yang mulai naik di atas ke
 Perjalanan berlanjut dan kami mampir berfoto di teluk Fjord. Rencananya adalah setengah jam. Namun ternyata amatlah sebentar. Orang-orang di dalam bus berdebat agar waktu lebih diefisienkan untuk jumatan. Cekrek-cekrek kami mendapat beberapa foto lalu naik ke bus dan melanjutkan perjalanan.
 
 Kami kemudian mampir sebentar di sebuah masjid melaksanakan salat Jum‘at. Di situlah BAB-ku akhirnya tuntas. 
+
+{% include carousel.html images=page.gallery_1 id="gallery-1" %}
   
 <div style="position:relative;width:820px;max-width:100%;height:560px;"><iframe width="820" height="560" src="https://maps.google.com/maps?q=29.0079366%2C+34.6847251&t=&z=13&ie=UTF8&iwloc=&output=embed" style="border:0;width:100%;height:100%;display:block;background:#fff;position:relative;z-index:2;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><span style="position:absolute;top:4px;left:8px;z-index:1;max-width:90%;overflow:hidden;white-space:nowrap;font-size:11px;line-height:1.2;color:#666;"><a href="https://www.alarm-clock.net">online alarm clock</a> | <a href="https://www.embedgooglemaps.xyz">custom google maps embed</a></span></div>
 
@@ -70,6 +127,8 @@ Sekitar pukul 19.00 CLT makanan tiba. Menunya adalah nasi bersama ayam panggang 
 Selepas makan malam, orang-orang mesir duduk melingkar di sebelah ruang umum menyalakan api anggun. Menyanyikan lagu demi lagu bersama. Beriring tarian mengelili nyala api. Kami ikut bersuka ria dan bertepuk tangan mengiringi.
 
 Sekitar pukul 21.30 CLT, kami bergegas menuju ke Sinai. Kami telah siap dan bus pun berangkat.
+
+{% include carousel.html images=page.gallery_2 id="gallery-2" %}
 
 <div style="position:relative;width:820px;max-width:100%;height:560px;"><iframe width="820" height="560" src="https://maps.google.com/maps?q=28.6367785%2C+33.9943587&t=&z=13&ie=UTF8&iwloc=&output=embed" style="border:0;width:100%;height:100%;display:block;background:#fff;position:relative;z-index:2;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><small style="position:absolute;bottom:4px;left:8px;z-index:1;max-width:90%;overflow:hidden;white-space:nowrap;font-size:11px;line-height:1.2;color:#666;"><a href="https://www.alarm-clock.net">online alarm clock</a> · <a href="https://www.embedgooglemaps.xyz">html map area</a></small></div>
 
@@ -111,4 +170,6 @@ Setelah merasa cukup melihat pemandangan dan mengambil foto, kami turun. Sekitar
 
 Aku tetap membersamai Afi. Setiap menuruni tangga ia meringis dan memejamkan mata. Kawan-kawan kuminta duluan. Kami berdua bahkan menjadi orang terakhir di trek turunan, disalip oleh orang-orang tua bertongkat. Melihat orang-orang tua itu, tangan kiriku langsung berlagak menjadi tongkat buat istriku. Menahan sebagian bebannya. Kuberanikan ia untuk turun dengan jarak lebih lebar sedikit dengan menumpu pada tungkai kaki depan, sambil berpegangan tangan kiriku. 
 
-Kami sampai di parkiran bus sekitar pukul 11.00 CLT, kemudian melanjutkan perjalanan pulang. Seperti waktu berangkat, sepanjang perjalanan pulang kami terhenti untuk pemeriksaan dan shalat. Melalui timeline di google maps, perjalanannya sendiri (mengecualikan pemberhentian) memakan waktu kurang lebih 6 jam untuk sampai di Kairo. 
+Kami sampai di parkiran bus sekitar pukul 11.00 CLT, kemudian melanjutkan perjalanan pulang. Seperti waktu berangkat, sepanjang perjalanan pulang kami terhenti untuk pemeriksaan dan shalat. Melalui timeline di google maps, perjalanannya sendiri (mengecualikan pemberhentian) memakan waktu kurang lebih 6 jam untuk sampai di Kairo.
+
+{% include carousel.html images=page.gallery_3 id="gallery-3" %}
