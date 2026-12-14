@@ -5,7 +5,7 @@ mermaid: true
 toc:
 pin: false
 title: Travel Log Sinai
-description: ""
+description: "Pukul 23.00 CLT kami (berenam) berangkat dari Mustasyfa Husain ke titik kumpul yang diberikan oleh travel (masriyyin) di Benzinat Misr, Maadi. Pihak travel mengatakan bus akan tiba di sana pukul 00.30 CLT. Rencana perjalanan: hari Jum‘at (11/12) di Benteng Shalahuddin dan Nuwaiba. Malam jumat berangkat ke Sinai. Sabtu (12/12) dini hari pendakian sampai pukul 9 pagi."
 tags:
   - travel
   - sinai
@@ -72,7 +72,7 @@ gallery_3:
 
 Pukul 23.00 CLT kami (berenam) berangkat dari Mustasyfa Husain ke titik kumpul yang diberikan oleh travel (masriyyin) di Benzinat Misr, Maadi. Pihak travel mengatakan bus akan tiba di sana pukul 00.30 CLT. Rencana perjalanan: hari Jum‘at (11/12) di Benteng Shalahuddin dan Nuwaiba. Malam jumat berangkat ke Sinai. Sabtu (12/12) dini hari pendakian sampai pukul 9 pagi.
 
-Persiapan saya dan istri cukup lengkap untuk 2 hari satu malam nanti. Kami berdua membawa air dari rumah sebanyak 3 botol air mineral 1.5 liter. Asumsinya 1 botol untuk hari pertama dari siang sampai malam, 1 botol untuk pendakian dan 1 botol untuk perjalanan turun. Kemudian beberapa jananan seperti cokelat, kacang, dan buah jeruk. Katanya butuh yang manis-manis untuk memulihkan energi selama pendakian. Kemudian kami juga membawa bekal makanan berat, beberapa lapis tortilla yang nanti diisi dengan 6 nugget untuk hari pertama. Kemudian telur rebus sebanyak 4 butir. Lalu roti fino kemasan berisi 4 buah, dan satu kaleng tuna sebagai isiannya, yang kami rencanakan untuk dimakan setelah menuruni gunung. Kawan-kawan juga terlihat sudah mempersiapkan bawaannya. 
+Persiapan saya dan istri cukup lengkap untuk 2 hari satu malam nanti. Kami berdua membawa air dari rumah sebanyak 3 botol air mineral 1.5 liter. Asumsinya 1 botol untuk hari pertama dari siang sampai malam, 1 botol untuk pendakian dan 1 botol untuk perjalanan turun. Kemudian beberapa jananan seperti cokelat, kacang, dan buah jeruk. Katanya butuh yang manis-manis untuk memulihkan energi selama pendakian. Kemudian kami juga membawa bekal makanan berat, beberapa lapis tortilla yang nanti diisi dengan 6 nugget untuk hari pertama. Kemudian telur rebus sebanyak 4 butir. Lalu roti fino kemasan berisi 6 buah, dan satu kaleng tuna sebagai isiannya, yang kami rencanakan untuk dimakan setelah menuruni gunung. Kawan-kawan juga terlihat sudah mempersiapkan bawaannya. 
 
 Alasan kami membawa makanan berat adalah karena pihak travel hanya menyediakan satu kali makan, yaitu ketika berada di kamp Nuwaiba.
 
@@ -104,7 +104,7 @@ Kami berfoto di seberang benteng itu. Dengan matahari yang mulai naik di atas ke
 
 <div style="position:relative;width:820px;max-width:100%;height:560px;"><iframe width="820" height="560" src="https://maps.google.com/maps?q=29.4331521%2C+34.8290417&t=&z=13&ie=UTF8&iwloc=&output=embed" style="border:0;width:100%;height:100%;display:block;background:#fff;position:relative;z-index:2;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><div style="position:absolute;top:4px;left:8px;z-index:1;max-width:90%;overflow:hidden;white-space:nowrap;font-size:12px;line-height:1.2;color:#666;"><a href="https://textcaseconvert.com/password-generator">strong password generator</a> | <a href="https://www.embedgooglemaps.xyz">google satellite maps zoom</a></div></div>
 
-Perjalanan berlanjut dan kami mampir berfoto di teluk Fjord. Rencananya adalah setengah jam. Namun ternyata amatlah sebentar. Orang-orang di dalam bus berdebat agar waktu lebih diefisienkan untuk jumatan. Cekrek-cekrek kami mendapat beberapa foto lalu naik ke bus dan melanjutkan perjalanan.
+Perjalanan berlanjut dan kami mampir berfoto di teluk Fjord. Rencananya adalah setengah jam. Namun ternyata amatlah sebentar. Orang-orang di dalam bus berdebat agar waktu lebih diefisienkan untuk jumatan. Cekrek-cekrek, kami mendapat beberapa foto lalu naik ke bus dan melanjutkan perjalanan.
 
 Kami kemudian mampir sebentar di sebuah masjid melaksanakan salat Jum‘at. Di situlah BAB-ku akhirnya tuntas. 
 
@@ -128,7 +128,7 @@ Kami menemukan pancuran terbuka. Kami tadah dengan botol-botol untuk kami bawa k
 
 Sekitar pukul 19.00 CLT makanan tiba. Menunya adalah nasi bersama ayam panggang dan kuftah.
 
-Selepas makan malam, orang-orang mesir duduk melingkar di sebelah ruang umum menyalakan api anggun. Menyanyikan lagu demi lagu bersama. Beriring tarian mengelili nyala api. Kami ikut bersuka ria dan bertepuk tangan mengiringi.
+Selepas makan malam, orang-orang mesir duduk melingkar di sebelah ruang umum menyalakan api unggun. Menyanyikan lagu demi lagu bersama. Beriring tarian mengelili nyala api. Kami ikut bersuka ria dan bertepuk tangan mengiringi.
 
 Sekitar pukul 21.30 CLT, kami bergegas menuju ke Sinai. Kami telah siap dan bus pun berangkat.
 
@@ -150,9 +150,9 @@ Kami juga sudah memastikan ransel yang kami pasang isinya komplit.
 
 Kami mulai memasuki pos pendakian pukul 02.15 setelah briefing dari pemandu. Pendakian dimulai dengan melalui biara st. Catherine. Kami diberitahu akan bisa masuk ke biara ini setelah turun.
 
-Pendakian pun dimulai. Jujur saja, sebenarnya pendakian ini terbilang nekat, khususnya bagi Afi, isteriku. Ia sempat mengalami cedera otot paha pada hari Rabu. Bahkan untuk menaiki tangga bus saja, bismillah berkali-kali ia ucapkan setiap menaiki satu anak tangga. Setiap anak tangga dilalui dengan pelan. 
+Jujur saja, sebenarnya pendakian ini terbilang nekat, khususnya bagi Afi, isteriku. Ia sempat mengalami cedera otot paha pada hari Rabu. Bahkan untuk menaiki tangga bus saja, bismillah berkali-kali ia ucapkan setiap menaiki satu anak tangga. Setiap anak tangga dilalui dengan pelan. 
 
-Pendakian pun berlangsung dan aku selalu membersamai Afi. Setiap sepuluh langkah yang pendek, Afi harus berhenti 8 detik untuk melenturkan kaki dan nafas. Teman-teman kuminta jalan duluan. “Asal ada yang sampai puncak!” aku berseronok. 
+Pendakian berlangsung dan aku selalu membersamai Afi. Setiap sepuluh langkah yang pendek, Afi harus berhenti 8 detik untuk melenturkan kaki dan nafas. Teman-teman kuminta jalan duluan. “Asal ada yang sampai puncak!” aku berseronok. 
 
 Senter kami berdua sempat mati. Padahal jalanan gelap gulita. Hanya di momen kebetulan saja ada orang-orang di belakang kami, buntut cahayanya melewati jalan setapak kami. Kadang onta yang baru menuruni trek bisa-bisa menabrak kami seandainya pemandu tidak berulang kali bilang “onta, onta, onta!!” 
 
