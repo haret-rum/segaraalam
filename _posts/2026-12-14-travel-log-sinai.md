@@ -92,7 +92,9 @@ Di wilayah Suez, dekat Uyoun Musa, suhu mencapai 6°C sewaktu kami tiba di rest 
   
 <div style="position:relative;width:820px;max-width:100%;height:560px;"><iframe width="820" height="560" src="https://maps.google.com/maps?q=29.4409420%2C+34.8412827&t=&z=13&ie=UTF8&iwloc=&output=embed" style="border:0;width:100%;height:100%;display:block;background:#fff;position:relative;z-index:2;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><span style="position:absolute;bottom:2px;left:10px;z-index:1;max-width:90%;overflow:hidden;white-space:nowrap;font-size:12px;line-height:1.2;color:#666;"><a href="https://www.time-date.net">time and date</a> - <a href="https://www.embedgooglemaps.xyz">Interactive Map</a></span></div>
 
-Memasuki provinsi Sinai, kami kembali dicek. Tepatnya sewaktu perjalanan menuju Nuwaiba. Bus berhenti kurang lebih setengah jam pengecekan. Perutku waktu itu sudah mulai ingin buang air besar. Biasa, rutinitas bangun tidur. Tak terpikir waktu itu mengapa tak turun mencari jamban.  
+Memasuki provinsi Sinai, kami kembali dicek. Tepatnya sewaktu perjalanan menuju Nuweiba. Bus berhenti kurang lebih setengah jam pengecekan. Perutku waktu itu sudah mulai ingin buang air besar. Biasa, rutinitas bangun tidur. Tak terpikir waktu itu mengapa tak turun mencari jamban.  
+
+## Benteng Salahuddin dan Teluk Fjord
 
 <div style="position:relative;width:820px;max-width:100%;height:560px;"><iframe width="820" height="560" src="https://maps.google.com/maps?q=29.4646275%2C+34.8552181&t=&z=13&ie=UTF8&iwloc=&output=embed" style="border:0;width:100%;height:100%;display:block;background:#fff;position:relative;z-index:2;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><div style="position:absolute;bottom:2px;left:10px;z-index:1;max-width:90%;overflow:hidden;white-space:nowrap;font-size:12px;line-height:1.2;color:#666;"><a href="https://textcaseconvert.com/password-generator">strong password generator</a> · <a href="https://www.embedgooglemaps.xyz">View Map</a></div></div>
 
@@ -107,6 +109,8 @@ Perjalanan berlanjut dan kami mampir berfoto di teluk Fjord. Rencananya adalah s
 Kami kemudian mampir sebentar di sebuah masjid melaksanakan salat Jum‘at. Di situlah BAB-ku akhirnya tuntas. 
 
 {% include carousel.html images=page.gallery_1 id="gallery-1" %}
+
+## Kamp Nuweiba
   
 <div style="position:relative;width:820px;max-width:100%;height:560px;"><iframe width="820" height="560" src="https://maps.google.com/maps?q=29.0079366%2C+34.6847251&t=&z=13&ie=UTF8&iwloc=&output=embed" style="border:0;width:100%;height:100%;display:block;background:#fff;position:relative;z-index:2;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><span style="position:absolute;top:4px;left:8px;z-index:1;max-width:90%;overflow:hidden;white-space:nowrap;font-size:11px;line-height:1.2;color:#666;"><a href="https://www.alarm-clock.net">online alarm clock</a> | <a href="https://www.embedgooglemaps.xyz">custom google maps embed</a></span></div>
 
@@ -129,6 +133,8 @@ Selepas makan malam, orang-orang mesir duduk melingkar di sebelah ruang umum men
 Sekitar pukul 21.30 CLT, kami bergegas menuju ke Sinai. Kami telah siap dan bus pun berangkat.
 
 {% include carousel.html images=page.gallery_2 id="gallery-2" %}
+
+## Mendaki Sinai
 
 <div style="position:relative;width:820px;max-width:100%;height:560px;"><iframe width="820" height="560" src="https://maps.google.com/maps?q=28.6367785%2C+33.9943587&t=&z=13&ie=UTF8&iwloc=&output=embed" style="border:0;width:100%;height:100%;display:block;background:#fff;position:relative;z-index:2;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><small style="position:absolute;bottom:4px;left:8px;z-index:1;max-width:90%;overflow:hidden;white-space:nowrap;font-size:11px;line-height:1.2;color:#666;"><a href="https://www.alarm-clock.net">online alarm clock</a> · <a href="https://www.embedgooglemaps.xyz">html map area</a></small></div>
 

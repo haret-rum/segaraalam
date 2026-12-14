@@ -4,16 +4,12 @@
 <div class="photo-carousel" id="{{ gallery_id }}">
   <div class="photo-carousel-track">
     {% for photo in include.images %}
-    <figure class="photo-carousel-slide">
-      <img
-        src="{{ photo.src | relative_url }}"
-        alt="{{ photo.alt | escape }}"
-        loading="lazy"
-      >
-      {% if photo.caption %}
-      <figcaption>{{ photo.caption }}</figcaption>
-      {% endif %}
-    </figure>
+<figure class="photo-carousel-slide">
+<img src="{{ photo.src | relative_url }}" alt="{{ photo.alt | escape }}" loading="lazy">
+{% if photo.caption %}
+<figcaption>{{ photo.caption }}</figcaption>
+{% endif %}
+</figure>
     {% endfor %}
   </div>
 
